@@ -1,0 +1,240 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.fs-36{
+    font-size: 36px;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-12{
+    font-size: 12px;
+}
+.bg{
+    background-color: #fff9eb;
+}
+/* ...........navbar......... */
+nav{
+    border-bottom: #ffedd4 2px solid;
+}
+nav .fa-utensils{
+    background-color: #ff4c1c;
+    padding: 24px;
+}
+.navbar-toggler{
+    border: 0;
+    transition: 0.5s ease;
+}
+.navbar-toggler:hover{
+    color:#ff4c1c;
+}
+.navbar-toggler:focus{
+    border: 0;
+    box-shadow: none;
+}
+nav img{
+    width: 40px ;
+    height: 40px;
+    border: #ffb86a 2px solid;
+    box-sizing: border-box;
+    margin-top: -10px;
+}
+.nav-link:hover{
+    color:#ff4c1c ;
+}
+/* ......header section...... */
+main header{
+    background-color: #fffbec;
+}
+main header .row{
+    border: #ffedd4 1px solid;
+    border-radius: 20px;
+    background-color: white;
+}
+.fa-star{
+    color: #fdc700;
+}
+.text-color{
+    color: #6a7282;
+}
+main header  .row .item1{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+main header  .row img{
+    border-top-left-radius: 19px ;
+    border-bottom-left-radius: 19px ;
+}
+.fa-clock{
+    color: rgb(255,105,0);
+}
+.fa-fire-burner{
+    color: rgb(251,44,54);
+}
+.fa-users{
+    color: rgb(43,127,255);
+}
+main header .row .item2{
+    width: 90%;
+    position: absolute;
+    bottom: 10px;
+    left: 25px;
+}
+main header  .content2{
+    max-height: 800px;
+    scrollbar-width: thin;
+}
+main header  .content2 .text1{
+    color: #008236;
+    background-color: #dbfce7;
+    padding: 4px 12px;
+    margin-right: 10px;
+}
+main header  .content2 .text2{
+    color: #1447e6;
+    background-color: #dbeafe;
+    padding: 4px 12px;
+}
+main header .content2 .fa-bookmark,
+main header .content2 .fa-share-nodes{
+    padding: 15px 23px;
+    border-radius: 10px;
+    background-color: #ffedd4;
+    color: #ff4c1c;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    transition: 0.4s ease;
+}
+main header .content2 .fa-bookmark:hover,
+main header .content2 .fa-share-nodes:hover{
+    background-color:#fcca9c ;
+}
+header .nav-pills{
+    padding-bottom: 18px;
+    border-bottom: #e5e7eb 1px solid;
+}
+header .nav-pills .nav-link.active{
+    color: #e55c00 ;
+    background-color: transparent;
+    border-bottom: 2px  #e55c00 solid;
+    border-radius: 0;
+}
+header .nav-pills .nav-link{
+    color: #6a7282;
+    transition: 0.4s;
+}
+header .nav-pills .nav-link:hover{
+    color: #17181b;
+    
+}
+header .tab-content p{
+    color: #364153;
+}
+header .tab-content .bg-1{
+    background-color: #ff6900;
+    padding: 3px 8px;
+    border-radius: 50%;
+    color: white;
+    font-size: 12px;
+    margin-right: 10px;
+}
+header .tab-content .scroll-1{
+    max-height: 363px;
+    scrollbar-width: thin;
+    scrollbar-color: #ffdbd2;
+}
+header .tab-content .scroll-2{
+    max-height: 380px;
+    scrollbar-width: thin;
+}
+header .tab-content .scroll-2 span.bg-5{
+    background-color: #ff6900;
+    padding: 10px 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    margin-right: 10px;
+}
+header .tab-content .bg-2{
+    background-color: #f9fafb;
+    margin-bottom: 20px;
+}
+header .tab-content .bg-2 i{
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+}
+.fa-fire{
+    color: #f54900;
+    background-color: #ffedd4;
+    
+}
+.fa-wheat-awn{
+    color: #d69518;
+    background-color: #fef9c2;
+    
+}
+.fa-seedling{
+    color:#00a63e;
+    background-color:#dbfce7;
+    
+}
+.fa-dumbbell{
+    color:#155dfc;
+    background-color:#dbeafe;
+    
+}
+.fa-droplet{
+    color:#e7000b;
+    background-color:#ffe2e2;
+    
+}
+.fa-cube{
+    color:#e60076;
+    background-color:#fce7f3;
+    
+}
+header .tab-content .bg-2 h4{
+    color: #364153;
+}
+
+.fa-circle-check{
+    color: #e17100;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 700;
+    margin-right: 10px;
+}
+.tab-pane .item{
+    padding: 14px;
+    border-radius: 10px;
+    border-left:4px solid #ffb900 ;
+    background-color: #fffbeb;
+    margin-bottom: 15px;
+}
+header .tab-content{
+    padding-bottom: 18px;
+    border-bottom: #e5e7eb 1px solid;
+}
+header .try{
+    background-image: linear-gradient(to right, #ff6800 , #fb2d35);
+    padding: 12px 24px ;
+    border-radius: 12px;
+    border: none;
+    transition: 0.3s;
+}
+header .try:hover{
+    background-image: linear-gradient(to right, #fa6b40 , #e7161d);
+    transform: scale(1.1 ,1.1);
+}

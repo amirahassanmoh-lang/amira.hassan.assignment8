@@ -1,0 +1,12 @@
+@media (min-width:640px){
+    .navbar-nav{
+        margin-top: 20px;
+        border-top: 1px solid #ffedd4;
+    }
+}
+@media (min-width:1000px){
+    .navbar-nav{
+        margin-top: 0;
+        border-top: none;
+    }
+}
